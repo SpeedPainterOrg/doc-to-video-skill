@@ -1,6 +1,6 @@
 {
   "name": "speedpainter-doc-to-video",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Convert Markdown docs, PRDs, blog posts, meeting notes, and research summaries into narrated explainer videos via SpeedPainter remote MCP.",
   "contextFileName": "rules/GEMINI.md",
   "mcpServers": {
