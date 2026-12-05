@@ -1,0 +1,18 @@
+{
+  "name": "speedpainter-doc-to-video",
+  "displayName": "SpeedPainter Doc to Video",
+  "version": "1.0.0",
+  "description": "Convert Markdown docs, PRDs, blog posts, meeting notes, and research summaries into narrated explainer videos via SpeedPainter remote MCP.",
+  "author": {
+    "name": "SpeedPainter",
+    "url": "https://www.speedpainter.org"
+  },
+  "homepage": "https://www.speedpainter.org",
+  "repository": "https://github.com/SpeedPainterOrg/doc-to-video-skill",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Turn README.md in this repo into a 90-second narrated explainer video for our launch page",
+    "Convert these meeting notes into a 60-second executive summary video with subtitles",
+    "Summarize this technical RFC into a 2-minute 16:9 architecture walkthrough video"
+  ]
+}
