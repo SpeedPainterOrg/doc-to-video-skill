@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "speedpainter-doc-to-video": {
+    "api": {
       "serverUrl": "https://api.speedpainter.org/mcp"
     }
   }
